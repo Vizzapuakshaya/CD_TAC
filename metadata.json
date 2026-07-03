@@ -1,0 +1,6 @@
+{
+  "name": "Three-Address Code Translator",
+  "description": "An interactive compiler front-end visualization tool that parses C-like programs, constructs annotated ASTs with SDD attributes, generates three-address code, translates expressions to Polish notation, and visualizes short-circuit boolean backpatching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
